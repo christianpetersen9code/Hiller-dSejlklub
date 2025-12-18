@@ -1,0 +1,11 @@
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\HillerødSejlklubLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\HillerødSejlklubLibrary.AssemblyInfoInputs.cache
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\HillerødSejlklubLibrary.AssemblyInfo.cs
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\HillerødSejlklubLibrary.csproj.CoreCompileInputs.cache
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\bin\Debug\net8.0\HillerødSejlklubLibrary.deps.json
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\bin\Debug\net8.0\HillerødSejlklubLibrary.dll
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\bin\Debug\net8.0\HillerødSejlklubLibrary.pdb
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\HillerødSejlklubLibrary.dll
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\refint\HillerødSejlklubLibrary.dll
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\HillerødSejlklubLibrary.pdb
+C:\Users\chris\Documents\Visual Studio projekter\HillerødSejlklubLibrary\HillerødSejlklubLibrary\obj\Debug\net8.0\ref\HillerødSejlklubLibrary.dll
